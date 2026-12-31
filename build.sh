@@ -2,7 +2,8 @@
 # story/story.json se video banata hai. Nateeja out/video.mp4
 set -e
 VOICE_ID=4BoDaQ6aygOP6fpsUmJe
-rm -rf work out
+if [ -n "$ELEVENLABS_API_KEY" ]; then
+  python3 scripts/elevenlabs.py tts work --voice "$VOICE_ID"
 cp -r story work
 mkdir -p out work/audio work/build
 if [ -n "7qBNUtXRGP0jPi0H4r8k" ]; then
