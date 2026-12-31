@@ -1,0 +1,217 @@
+{
+ "title": "Attendance",
+ "fps": 30,
+ "width": 720,
+ "height": 1280,
+ "tail": 0.8,
+ "style": {
+  "caption": {
+   "size": 50,
+   "y": 0.725
+  },
+  "cutSfx": true
+ },
+ "cast": {
+  "chintu": {
+   "preset": "kid"
+  },
+  "sir": {
+   "preset": "teacher"
+  }
+ },
+ "shots": [
+  {
+   "set": "classroom",
+   "lines": [
+    "Chintu ne",
+    "attendance register",
+    "*khola.*"
+   ],
+   "cast": {
+    "chintu": {
+     "spot": "desk2",
+     "hold": "book",
+     "expr": "smile"
+    }
+   },
+   "camera": {
+    "on": "chintu",
+    "shot": "close",
+    "move": "push"
+   },
+   "props": []
+  },
+  {
+   "set": "classroom",
+   "lines": [
+    "Class mein",
+    "*tees* bachche the."
+   ],
+   "cast": {
+    "sir": {
+     "spot": "teacher",
+     "do": [
+      {
+       "do": "point",
+       "at": "start"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "sir",
+    "shot": "medium",
+    "move": "push"
+   },
+   "mood": "day"
+  },
+  {
+   "set": "classroom",
+   "lines": [
+    "Lekin register mein",
+    "naam the",
+    "*ikattis!*"
+   ],
+   "cast": {
+    "chintu": {
+     "spot": "desk2",
+     "hold": "book",
+     "expr": "nervous",
+     "do": [
+      {
+       "expr": "shock",
+       "at": "ikattis!"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "chintu",
+    "shot": "medium",
+    "move": "push"
+   },
+   "fx": [
+    {
+     "icon": "exclaim",
+     "on": "chintu",
+     "at": "ikattis!"
+    },
+    {
+     "punch": 0.2,
+     "at": "ikattis!"
+    }
+   ]
+  },
+  {
+   "set": "classroom",
+   "lines": [
+    "Sir hase",
+    "aur bole,",
+    "*galti hogi.*"
+   ],
+   "cast": {
+    "sir": {
+     "spot": "teacher",
+     "expr": "laugh",
+     "do": [
+      {
+       "do": "laugh",
+       "at": "start"
+      },
+      {
+       "do": "talk",
+       "at": "galti hogi."
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "sir",
+    "shot": "close",
+    "move": "push"
+   }
+  },
+  {
+   "set": "classroom",
+   "lines": [
+    "Tabhi peeche se",
+    "awaaz aayi,"
+   ],
+   "cast": {
+    "chintu": {
+     "spot": "desk2",
+     "expr": "scared",
+     "do": [
+      {
+       "do": "turn",
+       "at": "start",
+       "to": "back"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "chintu",
+    "shot": "medium",
+    "move": "push"
+   },
+   "mood": "night",
+   "fx": [
+    {
+     "sfx": "night_hit",
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "set": "classroom",
+   "lines": [
+    "*Present, Sir!*"
+   ],
+   "cast": {
+    "sir": {
+     "spot": "teacher",
+     "expr": "shock"
+    }
+   },
+   "camera": {
+    "on": "sir",
+    "shot": "extreme",
+    "move": "push"
+   },
+   "mood": "night",
+   "fx": [
+    {
+     "shake": 0.12,
+     "at": "start"
+    }
+   ]
+  },
+  {
+   "set": "classroom",
+   "lines": [
+    "Aakhri bench",
+    "bilkul",
+    "*khaali thi.*"
+   ],
+   "cast": {},
+   "camera": {
+    "on": "desk6",
+    "shot": "full",
+    "move": "push"
+   },
+   "mood": "night",
+   "fx": [
+    {
+     "icon": "question",
+     "pos": [
+      0.5,
+      0.3
+     ],
+     "at": "khaali thi."
+    }
+   ],
+   "out": "fade"
+  }
+ ]
+}
