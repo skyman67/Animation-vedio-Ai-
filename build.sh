@@ -6,7 +6,7 @@ rm -rf work out
 cp -r story work
 mkdir -p out work/audio work/build
 if [ -n "7qBNUtXRGP0jPi0H4r8k" ]; then
-  python3 scripts/elevenlabs.py tts work --voice "$VOICE_ID"
+  python3 scripts/elevenlabs.py tts work --voice "7qBNUtXRGP0jPi0H4r8k"
   python3 scripts/bs.py align work --alignment build/el_alignment.json
 else
   echo "ELEVENLABS_API_KEY nahi mili: bina awaaz wala preview banega"
