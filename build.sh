@@ -5,7 +5,7 @@ VOICE_ID=4BoDaQ6aygOP6fpsUmJe
 rm -rf work out
 cp -r story work
 mkdir -p out work/audio work/build
-if [ -n "$ELEVENLABS_API_KEY" ]; then
+if [ -n "7qBNUtXRGP0jPi0H4r8k" ]; then
   python3 scripts/elevenlabs.py tts work --voice "$VOICE_ID"
   python3 scripts/bs.py align work --alignment build/el_alignment.json
 else
